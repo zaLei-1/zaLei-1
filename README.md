@@ -9,11 +9,15 @@ Master's student in **Control Engineering** at the Civil Aviation University of 
 - Exploring **DualMixer** as a backbone inside a staged RUL framework
 - Tools I use day to day: **Python, PyTorch**, time-series analysis, signal processing
 
-## Fun side projects
+## Featured projects
 
+- [grok-x-radar](https://github.com/zaLei-1/grok-x-radar) — collect posts about a topic and turn them into a trend brief with the **xAI Grok API** (CLI, with a fully offline demo mode)
+- [synthwave-beat-lab](https://github.com/zaLei-1/synthwave-beat-lab) — a neon synthwave beat lab in the browser: Web Audio step sequencer, drum machine and playable synth, no build step
+- [rul-toy-demo](https://github.com/zaLei-1/rul-toy-demo) — a toy staged-degradation RUL demo
 - [snake-python](https://github.com/zaLei-1/snake-python) — a tiny terminal Snake game in pure Python
 - [fun-web-games](https://github.com/zaLei-1/fun-web-games) — single-file browser games, no build step
-- [rul-toy-demo](https://github.com/zaLei-1/rul-toy-demo) — a toy staged-degradation RUL demo
+
+Currently applying to **Grok for Builders** — I build small, working tools and web toys, and I want to build more with Grok Build and the Grok API.
 
 ## Interests
 
