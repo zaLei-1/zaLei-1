@@ -19,6 +19,10 @@ Master's student in **Control Engineering** at the Civil Aviation University of 
 
 Currently applying to **Grok for Builders** — I build small, working tools and web toys, and I want to build more with Grok Build and the Grok API.
 
+## Community
+
+- Raised a risk-boundary proposal for Antigravity third-party tooling in [jlcodes99/cockpit-tools#3380](https://github.com/jlcodes99/cockpit-tools/issues/3380) — the maintainer adopted the suggestions (explicit switches and risk notes for networked quota features, keeping local-only account management) and closed the issue as completed
+
 ## Interests
 
 Prognostics and Health Management (PHM), fault diagnosis, deep learning for time series.
